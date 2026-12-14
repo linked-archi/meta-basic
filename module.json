@@ -1,0 +1,42 @@
+{
+  "id": "meta-basic",
+  "requires": [
+    "meta-core"
+  ],
+  "assets": [
+    {
+      "file": "basic-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/basic/metamodel#"
+    },
+    {
+      "file": "basic-notation.ttl",
+      "namespace": "https://meta.linked.archi/basic/notation#"
+    },
+    {
+      "file": "basic-onto.ttl",
+      "namespace": "https://meta.linked.archi/basic#"
+    },
+    {
+      "file": "basic-presentation-contexts.ttl",
+      "namespace": "https://meta.linked.archi/basic/presentation-contexts#"
+    },
+    {
+      "file": "basic-tax.ttl",
+      "namespace": "https://meta.linked.archi/basic/tax#"
+    },
+    {
+      "file": "notation-bubble/basic-notation-bubble.ttl",
+      "namespace": "https://meta.linked.archi/basic/notation-bubble#"
+    }
+  ],
+  "staticAssets": [
+    {
+      "directory": "icons",
+      "mount": "/basic/icons/"
+    },
+    {
+      "directory": "notation-bubble/icons",
+      "mount": "/basic/notation-bubble/icons/"
+    }
+  ]
+}
