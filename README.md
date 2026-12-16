@@ -13,4 +13,6 @@ Basic is a minimal modelling language with three element types and three relatio
 
 The metamodel manifest ties the vocabulary, taxonomy, default notation, and presentation contexts together. The Workshop context selects the [bubble notation](notation-bubble/README.md). [`module.json`](module.json) lists the canonical asset namespaces and the icon mounts. Basic imports [Core](https://meta.linked.archi/core) and [CoreVis](https://meta.linked.archi/core-vis).
 
+Changes follow the [contributor rules](https://github.com/linked-archi/meta-index/blob/main/AGENTS.md) of `meta-index`, which validates these files and builds [meta.linked.archi](https://meta.linked.archi/) from them.
+
 The six Turtle files retain their attribution and [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) declarations.
